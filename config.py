@@ -8,9 +8,9 @@ class CFG:
     train_dir = os.path.join(data_root, "train")
     val_dir = os.path.join(data_root, "val")
 
-    num_classes = 64
+    num_classes = 126
 
-    batch_size = 128
+    batch_size = 64
     epochs = 80
 
     lr = 1e-4
