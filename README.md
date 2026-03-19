@@ -1,0 +1,1 @@
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINotidPuNJSmGC99PHAY5CNk6cDIZg1h8fSy9oczzbUf tranducthien@MacBook-Pro-cua-Tran-4.local

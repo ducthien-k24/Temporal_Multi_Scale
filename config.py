@@ -7,6 +7,7 @@ class CFG:
 
     train_dir = os.path.join(data_root, "train")
     val_dir = os.path.join(data_root, "val")
+    test_dir = os.path.join(data_root, "test")
 
     num_classes = 126
 
